@@ -1,0 +1,323 @@
+table,july_year,fy_ad,category_code,category_name,group_name,value_npr_bn,status,edition,source_sheet
+product,2016,2015/16,bills_purchased,Bills purchased,Working capital,12.531,revised,2016-17,Product Credit
+product,2017,2016/17,bills_purchased,Bills purchased,Working capital,17.354,provisional,2016-17,Product Credit
+product,2018,2017/18,bills_purchased,Bills purchased,Working capital,2.859,final,2019-20,Product credit
+product,2019,2018/19,bills_purchased,Bills purchased,Working capital,3.342,final,2019-20,Product credit
+product,2020,2019/20,bills_purchased,Bills purchased,Working capital,3.304,final,2019-20,Product credit
+product,2021,2020/21,bills_purchased,Bills purchased,Working capital,4.404,final,2022-23,51.Product credit
+product,2022,2021/22,bills_purchased,Bills purchased,Working capital,3.13,revised,2022-23,51.Product credit
+product,2023,2022/23,bills_purchased,Bills purchased,Working capital,4.271,provisional,2022-23,51.Product credit
+product,2024,2023/24,bills_purchased,Bills purchased,Working capital,7.815,final,2025-26,54.Product credit
+product,2025,2024/25,bills_purchased,Bills purchased,Working capital,12.372,revised,2025-26,54.Product credit
+product,2026,2025/26,bills_purchased,Bills purchased,Working capital,14.327,provisional,2025-26,54.Product credit
+product,2021,2020/21,cash_credit,Cash credit,Working capital,0.0,final,2022-23,51.Product credit
+product,2022,2021/22,cash_credit,Cash credit,Working capital,0.0,revised,2022-23,51.Product credit
+product,2023,2022/23,cash_credit,Cash credit,Working capital,516.553,provisional,2022-23,51.Product credit
+product,2024,2023/24,cash_credit,Cash credit,Working capital,648.712,final,2025-26,54.Product credit
+product,2025,2024/25,cash_credit,Cash credit,Working capital,650.703,revised,2025-26,54.Product credit
+product,2026,2025/26,cash_credit,Cash credit,Working capital,638.829,provisional,2025-26,54.Product credit
+product,2016,2015/16,demand_working_capital,Demand and working capital loan,Working capital,365.913,revised,2016-17,Product Credit
+product,2017,2016/17,demand_working_capital,Demand and working capital loan,Working capital,404.021,provisional,2016-17,Product Credit
+product,2018,2017/18,demand_working_capital,Demand and working capital loan,Working capital,498.123,final,2019-20,Product credit
+product,2019,2018/19,demand_working_capital,Demand and working capital loan,Working capital,615.755,final,2019-20,Product credit
+product,2020,2019/20,demand_working_capital,Demand and working capital loan,Working capital,702.115,final,2019-20,Product credit
+product,2021,2020/21,demand_working_capital,Demand and working capital loan,Working capital,880.272,final,2022-23,51.Product credit
+product,2022,2021/22,demand_working_capital,Demand and working capital loan,Working capital,1014.048,revised,2022-23,51.Product credit
+product,2023,2022/23,demand_working_capital,Demand and working capital loan,Working capital,880.119,provisional,2022-23,51.Product credit
+product,2024,2023/24,demand_working_capital,Demand and working capital loan,Working capital,725.474,final,2025-26,54.Product credit
+product,2025,2024/25,demand_working_capital,Demand and working capital loan,Working capital,821.007,revised,2025-26,54.Product credit
+product,2026,2025/26,demand_working_capital,Demand and working capital loan,Working capital,880.952,provisional,2025-26,54.Product credit
+product,2016,2015/16,deprived_sector,Deprived sector loan,Directed lending,81.211,revised,2016-17,Product Credit
+product,2017,2016/17,deprived_sector,Deprived sector loan,Directed lending,111.464,provisional,2016-17,Product Credit
+product,2018,2017/18,deprived_sector,Deprived sector loan,Directed lending,137.725,final,2019-20,Product credit
+product,2019,2018/19,deprived_sector,Deprived sector loan,Directed lending,177.39,final,2019-20,Product credit
+product,2020,2019/20,deprived_sector,Deprived sector loan,Directed lending,201.627,final,2019-20,Product credit
+product,2021,2020/21,deprived_sector,Deprived sector loan,Directed lending,293.487,final,2022-23,51.Product credit
+product,2022,2021/22,deprived_sector,Deprived sector loan,Directed lending,335.623,revised,2022-23,51.Product credit
+product,2023,2022/23,deprived_sector,Deprived sector loan,Directed lending,307.697,provisional,2022-23,51.Product credit
+product,2024,2023/24,deprived_sector,Deprived sector loan,Directed lending,312.186,final,2025-26,54.Product credit
+product,2025,2024/25,deprived_sector,Deprived sector loan,Directed lending,296.624,revised,2025-26,54.Product credit
+product,2026,2025/26,deprived_sector,Deprived sector loan,Directed lending,300.788,provisional,2025-26,54.Product credit
+product,2016,2015/16,hire_purchase,Hire purchase loan,Households,110.086,revised,2016-17,Product Credit
+product,2017,2016/17,hire_purchase,Hire purchase loan,Households,149.331,provisional,2016-17,Product Credit
+product,2018,2017/18,hire_purchase,Hire purchase loan,Households,171.031,final,2019-20,Product credit
+product,2019,2018/19,hire_purchase,Hire purchase loan,Households,180.957,final,2019-20,Product credit
+product,2020,2019/20,hire_purchase,Hire purchase loan,Households,174.058,final,2019-20,Product credit
+product,2021,2020/21,hire_purchase,Hire purchase loan,Households,160.667,final,2022-23,51.Product credit
+product,2022,2021/22,hire_purchase,Hire purchase loan,Households,157.163,revised,2022-23,51.Product credit
+product,2023,2022/23,hire_purchase,Hire purchase loan,Households,159.205,provisional,2022-23,51.Product credit
+product,2024,2023/24,hire_purchase,Hire purchase loan,Households,124.102,final,2025-26,54.Product credit
+product,2025,2024/25,hire_purchase,Hire purchase loan,Households,128.696,revised,2025-26,54.Product credit
+product,2026,2025/26,hire_purchase,Hire purchase loan,Households,143.038,provisional,2025-26,54.Product credit
+product,2016,2015/16,home_loan,Personal home loan,Housing,142.813,revised,2016-17,Product Credit
+product,2017,2016/17,home_loan,Personal home loan,Housing,167.828,provisional,2016-17,Product Credit
+product,2018,2017/18,home_loan,Personal home loan,Housing,201.652,final,2019-20,Product credit
+product,2019,2018/19,home_loan,Personal home loan,Housing,237.959,final,2019-20,Product credit
+product,2020,2019/20,home_loan,Personal home loan,Housing,252.542,final,2019-20,Product credit
+product,2021,2020/21,home_loan,Personal home loan,Housing,298.261,final,2022-23,51.Product credit
+product,2022,2021/22,home_loan,Personal home loan,Housing,337.799,revised,2022-23,51.Product credit
+product,2023,2022/23,home_loan,Personal home loan,Housing,348.121,provisional,2022-23,51.Product credit
+product,2024,2023/24,home_loan,Personal home loan,Housing,387.016,final,2025-26,54.Product credit
+product,2025,2024/25,home_loan,Personal home loan,Housing,417.566,revised,2025-26,54.Product credit
+product,2026,2025/26,home_loan,Personal home loan,Housing,474.038,provisional,2025-26,54.Product credit
+product,2016,2015/16,margin_loan,Margin loan (share-backed),Property and speculation,37.657,revised,2016-17,Product Credit
+product,2017,2016/17,margin_loan,Margin loan (share-backed),Property and speculation,40.476,provisional,2016-17,Product Credit
+product,2018,2017/18,margin_loan,Margin loan (share-backed),Property and speculation,41.085,final,2019-20,Product credit
+product,2019,2018/19,margin_loan,Margin loan (share-backed),Property and speculation,45.417,final,2019-20,Product credit
+product,2020,2019/20,margin_loan,Margin loan (share-backed),Property and speculation,50.41,final,2019-20,Product credit
+product,2021,2020/21,margin_loan,Margin loan (share-backed),Property and speculation,106.284,final,2022-23,51.Product credit
+product,2022,2021/22,margin_loan,Margin loan (share-backed),Property and speculation,80.508,revised,2022-23,51.Product credit
+product,2023,2022/23,margin_loan,Margin loan (share-backed),Property and speculation,76.308,provisional,2022-23,51.Product credit
+product,2024,2023/24,margin_loan,Margin loan (share-backed),Property and speculation,90.093,final,2025-26,54.Product credit
+product,2025,2024/25,margin_loan,Margin loan (share-backed),Property and speculation,140.702,revised,2025-26,54.Product credit
+product,2026,2025/26,margin_loan,Margin loan (share-backed),Property and speculation,166.508,provisional,2025-26,54.Product credit
+product,2016,2015/16,overdraft,Overdraft,Working capital,294.335,revised,2016-17,Product Credit
+product,2017,2016/17,overdraft,Overdraft,Working capital,359.292,provisional,2016-17,Product Credit
+product,2018,2017/18,overdraft,Overdraft,Working capital,410.944,final,2019-20,Product credit
+product,2019,2018/19,overdraft,Overdraft,Working capital,455.716,final,2019-20,Product credit
+product,2020,2019/20,overdraft,Overdraft,Working capital,488.596,final,2019-20,Product credit
+product,2021,2020/21,overdraft,Overdraft,Working capital,634.348,final,2022-23,51.Product credit
+product,2022,2021/22,overdraft,Overdraft,Working capital,718.792,revised,2022-23,51.Product credit
+product,2023,2022/23,overdraft,Overdraft,Working capital,231.887,provisional,2022-23,51.Product credit
+product,2024,2023/24,overdraft,Overdraft,Working capital,124.431,final,2025-26,54.Product credit
+product,2025,2024/25,overdraft,Overdraft,Working capital,111.435,revised,2025-26,54.Product credit
+product,2026,2025/26,overdraft,Overdraft,Working capital,117.279,provisional,2025-26,54.Product credit
+product,2016,2015/16,product_other,Other products,Other,183.9,revised,2016-17,Product Credit
+product,2017,2016/17,product_other,Other products,Other,225.1,provisional,2016-17,Product Credit
+product,2018,2017/18,product_other,Other products,Other,279.876,final,2019-20,Product credit
+product,2019,2018/19,product_other,Other products,Other,358.628,final,2019-20,Product credit
+product,2020,2019/20,product_other,Other products,Other,373.083,final,2019-20,Product credit
+product,2021,2020/21,product_other,Other products,Other,473.662,final,2022-23,51.Product credit
+product,2022,2021/22,product_other,Other products,Other,558.47,revised,2022-23,51.Product credit
+product,2023,2022/23,product_other,Other products,Other,452.303,provisional,2022-23,51.Product credit
+product,2024,2023/24,product_other,Other products,Other,465.365,final,2025-26,54.Product credit
+product,2025,2024/25,product_other,Other products,Other,544.366,revised,2025-26,54.Product credit
+product,2026,2025/26,product_other,Other products,Other,629.287,provisional,2025-26,54.Product credit
+product,2016,2015/16,real_estate,Real estate loan,Property and speculation,108.06,revised,2016-17,Product Credit
+product,2017,2016/17,real_estate,Real estate loan,Property and speculation,125.918,provisional,2016-17,Product Credit
+product,2018,2017/18,real_estate,Real estate loan,Property and speculation,141.908,final,2019-20,Product credit
+product,2019,2018/19,real_estate,Real estate loan,Property and speculation,146.991,final,2019-20,Product credit
+product,2020,2019/20,real_estate,Real estate loan,Property and speculation,163.48,final,2019-20,Product credit
+product,2021,2020/21,real_estate,Real estate loan,Property and speculation,183.617,final,2022-23,51.Product credit
+product,2022,2021/22,real_estate,Real estate loan,Property and speculation,228.255,revised,2022-23,51.Product credit
+product,2023,2022/23,real_estate,Real estate loan,Property and speculation,249.442,provisional,2022-23,51.Product credit
+product,2024,2023/24,real_estate,Real estate loan,Property and speculation,268.129,final,2025-26,54.Product credit
+product,2025,2024/25,real_estate,Real estate loan,Property and speculation,275.96,revised,2025-26,54.Product credit
+product,2026,2025/26,real_estate,Real estate loan,Property and speculation,267.626,provisional,2025-26,54.Product credit
+product,2016,2015/16,term_loan,Term loan,Business investment,272.669,revised,2016-17,Product Credit
+product,2017,2016/17,term_loan,Term loan,Business investment,320.911,provisional,2016-17,Product Credit
+product,2018,2017/18,term_loan,Term loan,Business investment,423.707,final,2019-20,Product credit
+product,2019,2018/19,term_loan,Term loan,Business investment,562.526,final,2019-20,Product credit
+product,2020,2019/20,term_loan,Term loan,Business investment,718.48,final,2019-20,Product credit
+product,2021,2020/21,term_loan,Term loan,Business investment,932.142,final,2022-23,51.Product credit
+product,2022,2021/22,term_loan,Term loan,Business investment,1196.912,revised,2022-23,51.Product credit
+product,2023,2022/23,term_loan,Term loan,Business investment,1579.796,provisional,2022-23,51.Product credit
+product,2024,2023/24,term_loan,Term loan,Business investment,1931.014,final,2025-26,54.Product credit
+product,2025,2024/25,term_loan,Term loan,Business investment,2067.453,revised,2025-26,54.Product credit
+product,2026,2025/26,term_loan,Term loan,Business investment,2156.394,provisional,2025-26,54.Product credit
+product,2016,2015/16,trust_receipt_import,Trust receipt (import) loan,Working capital,72.678,revised,2016-17,Product Credit
+product,2017,2016/17,trust_receipt_import,Trust receipt (import) loan,Working capital,64.53,provisional,2016-17,Product Credit
+product,2018,2017/18,trust_receipt_import,Trust receipt (import) loan,Working capital,113.869,final,2019-20,Product credit
+product,2019,2018/19,trust_receipt_import,Trust receipt (import) loan,Working capital,127.216,final,2019-20,Product credit
+product,2020,2019/20,trust_receipt_import,Trust receipt (import) loan,Working capital,138.316,final,2019-20,Product credit
+product,2021,2020/21,trust_receipt_import,Trust receipt (import) loan,Working capital,205.641,final,2022-23,51.Product credit
+product,2022,2021/22,trust_receipt_import,Trust receipt (import) loan,Working capital,78.432,revised,2022-23,51.Product credit
+product,2023,2022/23,trust_receipt_import,Trust receipt (import) loan,Working capital,73.578,provisional,2022-23,51.Product credit
+product,2024,2023/24,trust_receipt_import,Trust receipt (import) loan,Working capital,82.835,final,2025-26,54.Product credit
+product,2025,2024/25,trust_receipt_import,Trust receipt (import) loan,Working capital,125.187,revised,2025-26,54.Product credit
+product,2026,2025/26,trust_receipt_import,Trust receipt (import) loan,Working capital,165.559,provisional,2025-26,54.Product credit
+sector,2012,2011/12,agriculture,Agriculture,Productive,28.794,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,agriculture,Agriculture,Productive,39.784,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,agriculture,Agriculture,Productive,50.91,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,agriculture,Agriculture,Productive,65.16,final,2016-17,Sect credit
+sector,2016,2015/16,agriculture,Agriculture,Productive,78.791,revised,2016-17,Sect credit
+sector,2017,2016/17,agriculture,Agriculture,Productive,90.041,provisional,2016-17,Sect credit
+sector,2018,2017/18,agriculture,Agriculture,Productive,135.757,final,2019-20,Sect credit
+sector,2019,2018/19,agriculture,Agriculture,Productive,193.457,revised,2019-20,Sect credit
+sector,2020,2019/20,agriculture,Agriculture,Productive,225.772,provisional,2019-20,Sect credit
+sector,2021,2020/21,agriculture,Agriculture,Productive,324.201,final,2022-23,49.Sect credit
+sector,2022,2021/22,agriculture,Agriculture,Productive,388.227,revised,2022-23,49.Sect credit
+sector,2023,2022/23,agriculture,Agriculture,Productive,414.661,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,agriculture,Agriculture,Productive,418.598,final,2025-26,52.Sect credit
+sector,2025,2024/25,agriculture,Agriculture,Productive,417.889,revised,2025-26,52.Sect credit
+sector,2026,2025/26,agriculture,Agriculture,Productive,410.434,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,construction,Construction,Productive,82.536,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,construction,Construction,Productive,96.068,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,construction,Construction,Productive,119.562,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,construction,Construction,Productive,152.872,final,2016-17,Sect credit
+sector,2016,2015/16,construction,Construction,Productive,182.872,revised,2016-17,Sect credit
+sector,2017,2016/17,construction,Construction,Productive,212.186,provisional,2016-17,Sect credit
+sector,2018,2017/18,construction,Construction,Productive,253.155,final,2019-20,Sect credit
+sector,2019,2018/19,construction,Construction,Productive,309.417,revised,2019-20,Sect credit
+sector,2020,2019/20,construction,Construction,Productive,347.42,provisional,2019-20,Sect credit
+sector,2021,2020/21,construction,Construction,Productive,411.328,final,2022-23,49.Sect credit
+sector,2022,2021/22,construction,Construction,Productive,190.196,revised,2022-23,49.Sect credit
+sector,2023,2022/23,construction,Construction,Productive,202.963,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,construction,Construction,Productive,207.997,final,2025-26,52.Sect credit
+sector,2025,2024/25,construction,Construction,Productive,231.393,revised,2025-26,52.Sect credit
+sector,2026,2025/26,construction,Construction,Productive,274.322,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,consumption,Consumption loans,Households,34.901,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,consumption,Consumption loans,Households,44.441,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,consumption,Consumption loans,Households,52.557,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,consumption,Consumption loans,Households,58.688,final,2016-17,Sect credit
+sector,2016,2015/16,consumption,Consumption loans,Households,65.187,revised,2016-17,Sect credit
+sector,2017,2016/17,consumption,Consumption loans,Households,85.339,provisional,2016-17,Sect credit
+sector,2018,2017/18,consumption,Consumption loans,Households,87.157,final,2019-20,Sect credit
+sector,2019,2018/19,consumption,Consumption loans,Households,90.105,revised,2019-20,Sect credit
+sector,2020,2019/20,consumption,Consumption loans,Households,91.348,provisional,2019-20,Sect credit
+sector,2021,2020/21,consumption,Consumption loans,Households,152.367,final,2022-23,49.Sect credit
+sector,2022,2021/22,consumption,Consumption loans,Households,867.485,revised,2022-23,49.Sect credit
+sector,2023,2022/23,consumption,Consumption loans,Households,926.396,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,consumption,Consumption loans,Households,1013.638,final,2025-26,52.Sect credit
+sector,2025,2024/25,consumption,Consumption loans,Households,1151.769,revised,2025-26,52.Sect credit
+sector,2026,2025/26,consumption,Consumption loans,Households,1357.355,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,finance_property,"Finance, insurance and fixed assets",Finance and property,80.107,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,finance_property,"Finance, insurance and fixed assets",Finance and property,84.622,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,finance_property,"Finance, insurance and fixed assets",Finance and property,90.657,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,finance_property,"Finance, insurance and fixed assets",Finance and property,107.253,final,2016-17,Sect credit
+sector,2016,2015/16,finance_property,"Finance, insurance and fixed assets",Finance and property,135.056,revised,2016-17,Sect credit
+sector,2017,2016/17,finance_property,"Finance, insurance and fixed assets",Finance and property,165.393,provisional,2016-17,Sect credit
+sector,2018,2017/18,finance_property,"Finance, insurance and fixed assets",Finance and property,203.035,final,2019-20,Sect credit
+sector,2019,2018/19,finance_property,"Finance, insurance and fixed assets",Finance and property,233.847,revised,2019-20,Sect credit
+sector,2020,2019/20,finance_property,"Finance, insurance and fixed assets",Finance and property,252.638,provisional,2019-20,Sect credit
+sector,2021,2020/21,finance_property,"Finance, insurance and fixed assets",Finance and property,337.198,final,2022-23,49.Sect credit
+sector,2022,2021/22,finance_property,"Finance, insurance and fixed assets",Finance and property,375.243,revised,2022-23,49.Sect credit
+sector,2023,2022/23,finance_property,"Finance, insurance and fixed assets",Finance and property,365.634,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,finance_property,"Finance, insurance and fixed assets",Finance and property,396.07,final,2025-26,52.Sect credit
+sector,2025,2024/25,finance_property,"Finance, insurance and fixed assets",Finance and property,440.738,revised,2025-26,52.Sect credit
+sector,2026,2025/26,finance_property,"Finance, insurance and fixed assets",Finance and property,462.871,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,local_government,Local government,Government,1.356,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,local_government,Local government,Government,1.255,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,local_government,Local government,Government,1.181,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,local_government,Local government,Government,1.715,final,2016-17,Sect credit
+sector,2016,2015/16,local_government,Local government,Government,1.655,revised,2016-17,Sect credit
+sector,2017,2016/17,local_government,Local government,Government,1.584,provisional,2016-17,Sect credit
+sector,2018,2017/18,local_government,Local government,Government,1.554,final,2019-20,Sect credit
+sector,2019,2018/19,local_government,Local government,Government,1.569,revised,2019-20,Sect credit
+sector,2020,2019/20,local_government,Local government,Government,1.583,provisional,2019-20,Sect credit
+sector,2021,2020/21,local_government,Local government,Government,1.54,final,2022-23,49.Sect credit
+sector,2022,2021/22,local_government,Local government,Government,1.125,revised,2022-23,49.Sect credit
+sector,2023,2022/23,local_government,Local government,Government,1.127,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,local_government,Local government,Government,1.218,final,2025-26,52.Sect credit
+sector,2025,2024/25,local_government,Local government,Government,1.234,revised,2025-26,52.Sect credit
+sector,2026,2025/26,local_government,Local government,Government,1.195,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,manufacturing,Manufacturing (Productions),Productive,156.363,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,manufacturing,Manufacturing (Productions),Productive,190.575,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,manufacturing,Manufacturing (Productions),Productive,222.679,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,manufacturing,Manufacturing (Productions),Productive,255.566,final,2016-17,Sect credit
+sector,2016,2015/16,manufacturing,Manufacturing (Productions),Productive,296.111,revised,2016-17,Sect credit
+sector,2017,2016/17,manufacturing,Manufacturing (Productions),Productive,329.8,provisional,2016-17,Sect credit
+sector,2018,2017/18,manufacturing,Manufacturing (Productions),Productive,397.854,final,2019-20,Sect credit
+sector,2019,2018/19,manufacturing,Manufacturing (Productions),Productive,478.561,revised,2019-20,Sect credit
+sector,2020,2019/20,manufacturing,Manufacturing (Productions),Productive,533.668,provisional,2019-20,Sect credit
+sector,2021,2020/21,manufacturing,Manufacturing (Productions),Productive,643.54,final,2022-23,49.Sect credit
+sector,2022,2021/22,manufacturing,Manufacturing (Productions),Productive,695.094,revised,2022-23,49.Sect credit
+sector,2023,2022/23,manufacturing,Manufacturing (Productions),Productive,752.814,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,manufacturing,Manufacturing (Productions),Productive,819.236,final,2025-26,52.Sect credit
+sector,2025,2024/25,manufacturing,Manufacturing (Productions),Productive,884.047,revised,2025-26,52.Sect credit
+sector,2026,2025/26,manufacturing,Manufacturing (Productions),Productive,930.341,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,metal_machinery,Metal and machinery,Productive,10.841,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,metal_machinery,Metal and machinery,Productive,13.051,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,metal_machinery,Metal and machinery,Productive,14.096,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,metal_machinery,Metal and machinery,Productive,16.208,final,2016-17,Sect credit
+sector,2016,2015/16,metal_machinery,Metal and machinery,Productive,19.473,revised,2016-17,Sect credit
+sector,2017,2016/17,metal_machinery,Metal and machinery,Productive,25.027,provisional,2016-17,Sect credit
+sector,2018,2017/18,metal_machinery,Metal and machinery,Productive,33.148,final,2019-20,Sect credit
+sector,2019,2018/19,metal_machinery,Metal and machinery,Productive,37.075,revised,2019-20,Sect credit
+sector,2020,2019/20,metal_machinery,Metal and machinery,Productive,46.073,provisional,2019-20,Sect credit
+sector,2021,2020/21,metal_machinery,Metal and machinery,Productive,61.99,final,2022-23,49.Sect credit
+sector,2022,2021/22,metal_machinery,Metal and machinery,Productive,72.472,revised,2022-23,49.Sect credit
+sector,2023,2022/23,metal_machinery,Metal and machinery,Productive,70.275,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,metal_machinery,Metal and machinery,Productive,70.287,final,2025-26,52.Sect credit
+sector,2025,2024/25,metal_machinery,Metal and machinery,Productive,73.073,revised,2025-26,52.Sect credit
+sector,2026,2025/26,metal_machinery,Metal and machinery,Productive,74.252,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,mines,Mining,Productive,2.713,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,mines,Mining,Productive,3.897,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,mines,Mining,Productive,3.588,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,mines,Mining,Productive,3.526,final,2016-17,Sect credit
+sector,2016,2015/16,mines,Mining,Productive,3.404,revised,2016-17,Sect credit
+sector,2017,2016/17,mines,Mining,Productive,3.894,provisional,2016-17,Sect credit
+sector,2018,2017/18,mines,Mining,Productive,5.033,final,2019-20,Sect credit
+sector,2019,2018/19,mines,Mining,Productive,7.313,revised,2019-20,Sect credit
+sector,2020,2019/20,mines,Mining,Productive,6.454,provisional,2019-20,Sect credit
+sector,2021,2020/21,mines,Mining,Productive,8.655,final,2022-23,49.Sect credit
+sector,2022,2021/22,mines,Mining,Productive,8.789,revised,2022-23,49.Sect credit
+sector,2023,2022/23,mines,Mining,Productive,11.776,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,mines,Mining,Productive,11.898,final,2025-26,52.Sect credit
+sector,2025,2024/25,mines,Mining,Productive,11.755,revised,2025-26,52.Sect credit
+sector,2026,2025/26,mines,Mining,Productive,12.07,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,sector_other,Other sectors,Other,118.049,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,sector_other,Other sectors,Other,149.741,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,sector_other,Other sectors,Other,176.637,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,sector_other,Other sectors,Other,212.596,final,2016-17,Sect credit
+sector,2016,2015/16,sector_other,Other sectors,Other,284.469,revised,2016-17,Sect credit
+sector,2017,2016/17,sector_other,Other sectors,Other,343.348,provisional,2016-17,Sect credit
+sector,2018,2017/18,sector_other,Other sectors,Other,406.813,final,2019-20,Sect credit
+sector,2019,2018/19,sector_other,Other sectors,Other,480.357,revised,2019-20,Sect credit
+sector,2020,2019/20,sector_other,Other sectors,Other,539.375,provisional,2019-20,Sect credit
+sector,2021,2020/21,sector_other,Other sectors,Other,727.945,final,2022-23,49.Sect credit
+sector,2022,2021/22,sector_other,Other sectors,Other,421.706,revised,2022-23,49.Sect credit
+sector,2023,2022/23,sector_other,Other sectors,Other,335.785,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,sector_other,Other sectors,Other,330.969,final,2025-26,52.Sect credit
+sector,2025,2024/25,sector_other,Other sectors,Other,329.428,revised,2025-26,52.Sect credit
+sector,2026,2025/26,sector_other,Other sectors,Other,299.769,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,service_industries,Service industries,Services,59.83,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,service_industries,Service industries,Services,71.808,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,service_industries,Service industries,Services,87.566,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,service_industries,Service industries,Services,107.994,final,2016-17,Sect credit
+sector,2016,2015/16,service_industries,Service industries,Services,126.575,revised,2016-17,Sect credit
+sector,2017,2016/17,service_industries,Service industries,Services,156.122,provisional,2016-17,Sect credit
+sector,2018,2017/18,service_industries,Service industries,Services,197.151,final,2019-20,Sect credit
+sector,2019,2018/19,service_industries,Service industries,Services,245.023,revised,2019-20,Sect credit
+sector,2020,2019/20,service_industries,Service industries,Services,299.277,provisional,2019-20,Sect credit
+sector,2021,2020/21,service_industries,Service industries,Services,361.863,final,2022-23,49.Sect credit
+sector,2022,2021/22,service_industries,Service industries,Services,393.407,revised,2022-23,49.Sect credit
+sector,2023,2022/23,service_industries,Service industries,Services,407.96,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,service_industries,Service industries,Services,433.146,final,2025-26,52.Sect credit
+sector,2025,2024/25,service_industries,Service industries,Services,488.55,revised,2025-26,52.Sect credit
+sector,2026,2025/26,service_industries,Service industries,Services,509.824,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,transport_comm_utilities,"Transport, communication and utilities",Services,36.09,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,transport_comm_utilities,"Transport, communication and utilities",Services,43.842,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,transport_comm_utilities,"Transport, communication and utilities",Services,47.292,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,transport_comm_utilities,"Transport, communication and utilities",Services,60.042,final,2016-17,Sect credit
+sector,2016,2015/16,transport_comm_utilities,"Transport, communication and utilities",Services,83.967,revised,2016-17,Sect credit
+sector,2017,2016/17,transport_comm_utilities,"Transport, communication and utilities",Services,105.1,provisional,2016-17,Sect credit
+sector,2018,2017/18,transport_comm_utilities,"Transport, communication and utilities",Services,133.168,final,2019-20,Sect credit
+sector,2019,2018/19,transport_comm_utilities,"Transport, communication and utilities",Services,176.814,revised,2019-20,Sect credit
+sector,2020,2019/20,transport_comm_utilities,"Transport, communication and utilities",Services,209.753,provisional,2019-20,Sect credit
+sector,2021,2020/21,transport_comm_utilities,"Transport, communication and utilities",Services,252.463,final,2022-23,49.Sect credit
+sector,2022,2021/22,transport_comm_utilities,"Transport, communication and utilities",Services,292.149,revised,2022-23,49.Sect credit
+sector,2023,2022/23,transport_comm_utilities,"Transport, communication and utilities",Services,353.56,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,transport_comm_utilities,"Transport, communication and utilities",Services,412.533,final,2025-26,52.Sect credit
+sector,2025,2024/25,transport_comm_utilities,"Transport, communication and utilities",Services,476.623,revised,2025-26,52.Sect credit
+sector,2026,2025/26,transport_comm_utilities,"Transport, communication and utilities",Services,548.092,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,transport_equipment,Transport equipment,Productive,17.494,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,transport_equipment,Transport equipment,Productive,18.156,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,transport_equipment,Transport equipment,Productive,22.382,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,transport_equipment,Transport equipment,Productive,23.002,final,2016-17,Sect credit
+sector,2016,2015/16,transport_equipment,Transport equipment,Productive,29.942,revised,2016-17,Sect credit
+sector,2017,2016/17,transport_equipment,Transport equipment,Productive,33.692,provisional,2016-17,Sect credit
+sector,2018,2017/18,transport_equipment,Transport equipment,Productive,36.936,final,2019-20,Sect credit
+sector,2019,2018/19,transport_equipment,Transport equipment,Productive,42.909,revised,2019-20,Sect credit
+sector,2020,2019/20,transport_equipment,Transport equipment,Productive,49.822,provisional,2019-20,Sect credit
+sector,2021,2020/21,transport_equipment,Transport equipment,Productive,52.951,final,2022-23,49.Sect credit
+sector,2022,2021/22,transport_equipment,Transport equipment,Productive,55.598,revised,2022-23,49.Sect credit
+sector,2023,2022/23,transport_equipment,Transport equipment,Productive,51.901,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,transport_equipment,Transport equipment,Productive,52.035,final,2025-26,52.Sect credit
+sector,2025,2024/25,transport_equipment,Transport equipment,Productive,52.327,revised,2025-26,52.Sect credit
+sector,2026,2025/26,transport_equipment,Transport equipment,Productive,53.895,provisional,2025-26,52.Sect credit
+sector,2012,2011/12,wholesale_retail,Wholesale and retail trade,Trade,161.394,final,2013-14,Sectorwise Loans
+sector,2013,2012/13,wholesale_retail,Wholesale and retail trade,Trade,198.296,provisional,2013-14,Sectorwise Loans
+sector,2014,2013/14,wholesale_retail,Wholesale and retail trade,Trade,244.24,estimate,2013-14,Sectorwise Loans
+sector,2015,2014/15,wholesale_retail,Wholesale and retail trade,Trade,297.465,final,2016-17,Sect credit
+sector,2016,2015/16,wholesale_retail,Wholesale and retail trade,Trade,374.35,revised,2016-17,Sect credit
+sector,2017,2016/17,wholesale_retail,Wholesale and retail trade,Trade,434.698,provisional,2016-17,Sect credit
+sector,2018,2017/18,wholesale_retail,Wholesale and retail trade,Trade,532.019,final,2019-20,Sect credit
+sector,2019,2018/19,wholesale_retail,Wholesale and retail trade,Trade,615.45,revised,2019-20,Sect credit
+sector,2020,2019/20,wholesale_retail,Wholesale and retail trade,Trade,662.828,provisional,2019-20,Sect credit
+sector,2021,2020/21,wholesale_retail,Wholesale and retail trade,Trade,836.742,final,2022-23,49.Sect credit
+sector,2022,2021/22,wholesale_retail,Wholesale and retail trade,Trade,947.638,revised,2022-23,49.Sect credit
+sector,2023,2022/23,wholesale_retail,Wholesale and retail trade,Trade,984.428,provisional,2022-23,49.Sect credit
+sector,2024,2023/24,wholesale_retail,Wholesale and retail trade,Trade,999.545,final,2025-26,52.Sect credit
+sector,2025,2024/25,wholesale_retail,Wholesale and retail trade,Trade,1033.244,revised,2025-26,52.Sect credit
+sector,2026,2025/26,wholesale_retail,Wholesale and retail trade,Trade,1020.204,provisional,2025-26,52.Sect credit
