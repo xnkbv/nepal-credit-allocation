@@ -4,7 +4,7 @@
 -- so run this file again after every load.
 -- =====================================================================
 
-DROP VIEW IF EXISTS v_new_credit_by_period, v_household_bucket,
+DROP VIEW IF EXISTS v_sector_consistent_groups, v_new_credit_by_period, v_household_bucket,
                     v_credit_by_group, v_credit_by_category CASCADE;
 
 -- ---------- 1. Every category, every year: level, share, growth ----------
@@ -88,3 +88,27 @@ SELECT
         / SUM(end_npr_bn - start_npr_bn) OVER (PARTITION BY credit_table, period)    AS share_of_new_credit_pct,
     start_npr_bn * 100.0 / SUM(start_npr_bn) OVER (PARTITION BY credit_table, period) AS share_at_start_pct
 FROM change;
+
+-- ---------- 5. Sector groups that are comparable for the whole 2012-2026 period ----------
+-- In 2022 NRB moved household loans out of Construction and Others into Consumable Loan.
+-- Putting those three (plus tiny Local Government) in one bucket, and keeping Construction
+-- out of Productive, gives groups whose definition does not change in 2022.
+CREATE VIEW v_sector_consistent_groups AS
+WITH g AS (
+    SELECT
+        july_year,
+        fy_ad,
+        CASE WHEN category_code IN ('consumption', 'construction', 'sector_other', 'local_government')
+                  THEN 'Households, construction and other'
+             WHEN group_name = 'Productive'
+                  THEN 'Productive (excl. construction)'
+             ELSE group_name END                                                     AS consistent_group,
+        SUM(value_npr_bn)                                                            AS value_npr_bn
+    FROM v_credit_by_category
+    WHERE credit_table = 'sector'
+    GROUP BY 1, 2, 3
+)
+SELECT
+    g.*,
+    value_npr_bn * 100.0 / SUM(value_npr_bn) OVER (PARTITION BY july_year)          AS share_pct
+FROM g;
