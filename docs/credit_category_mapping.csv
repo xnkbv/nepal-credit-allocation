@@ -1,0 +1,28 @@
+table,label_clean,category_code,category_name,group_name,note
+sector,Agriculture,agriculture,Agriculture,Productive,Agro-processing moved here from Productions in Oct 2017
+sector,Mines,mines,Mining,Productive,
+sector,Productions,manufacturing,Manufacturing (Productions),Productive,Lost agro-processing to Agriculture in Oct 2017
+sector,Construction,construction,Construction,Productive,
+sector,"Metal Productions, Machinary, and Electrical Tools and fitting",metal_machinery,Metal and machinery,Productive,
+sector,Transportation Equipment Production and Fitting,transport_equipment,Transport equipment,Productive,
+sector,"Transportation, Communications and Public Services",transport_comm_utilities,"Transport, communication and utilities",Services,
+sector,Wholesaler and Retailers,wholesale_retail,Wholesale and retail trade,Trade,
+sector,"Finance, Insurance and Fixed Assets",finance_property,"Finance, insurance and fixed assets",Finance and property,Label without the second comma in 2013/14
+sector,"Finance, Insurance, and Fixed Assets",finance_property,"Finance, insurance and fixed assets",Finance and property,
+sector,Service Industries,service_industries,Service industries,Services,
+sector,Consumable Loan,consumption,Consumption loans,Households,
+sector,Local Government,local_government,Local government,Government,
+sector,Others,sector_other,Other sectors,Other,
+product,Term Loan,term_loan,Term loan,Business investment,
+product,Overdraft,overdraft,Overdraft,Working capital,Reclassified with Cash Credit in Feb 2023
+product,Cash Credit Loan,cash_credit,Cash credit,Working capital,New category from 2022/23 edition
+product,Trust Receipt Loan / Import Loan,trust_receipt_import,Trust receipt (import) loan,Working capital,
+product,Demand and Other Working Capital Loan,demand_working_capital,Demand and working capital loan,Working capital,
+product,Bills Purchased,bills_purchased,Bills purchased,Working capital,
+product,Residential Personal Home Loan (Up to Rs. 10 million),home_loan,Personal home loan,Housing,Limit Rs 10 million before Oct 2017
+product,Residential Personal Home Loan (Up to Rs. 15 million),home_loan,Personal home loan,Housing,"Limit Rs 15 million from Oct 2017, Rs 20 million from mid-July 2023"
+product,Real Estate Loan,real_estate,Real estate loan,Property and speculation,
+product,Margin Nature Loan,margin_loan,Margin loan (share-backed),Property and speculation,
+product,Hire Purchase Loan,hire_purchase,Hire purchase loan,Households,
+product,Deprived Sector Loan,deprived_sector,Deprived sector loan,Directed lending,
+product,Other Product,product_other,Other products,Other,
